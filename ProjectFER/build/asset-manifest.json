@@ -1,0 +1,36 @@
+{
+  "files": {
+    "main.css": "/static/css/main.47c09d89.css",
+    "main.js": "/static/js/main.0c386384.js",
+    "static/media/gigabyte-b760m-ds3h.jpg": "/static/media/gigabyte-b760m-ds3h.a15dd87596376ebb9a39.jpg",
+    "static/media/background.jpg": "/static/media/background.ce117f68af8403517bc2.jpg",
+    "static/media/asus-rog-strix-b650a.jpg": "/static/media/asus-rog-strix-b650a.3492949562f1b92a432a.jpg",
+    "static/media/asus-tuf-b760m.jpg": "/static/media/asus-tuf-b760m.dbdc55d54c7f904092fb.jpg",
+    "static/media/kingston-fury-32gb.jpg": "/static/media/kingston-fury-32gb.8b88800c281f9fba3765.jpg",
+    "static/media/gigabyte-b650-gamingx.jpg": "/static/media/gigabyte-b650-gamingx.08f8f4afac1fff899a38.jpg",
+    "static/media/asus-tuf-vg27aq.jpg": "/static/media/asus-tuf-vg27aq.0f9a81098ce78800bf6e.jpg",
+    "static/media/corsair-4000d.jpg": "/static/media/corsair-4000d.e9d90eecf271ff80562b.jpg",
+    "static/media/msi-rtx4070ti.jpg": "/static/media/msi-rtx4070ti.665ab6ae79ab427c0ce7.jpg",
+    "static/media/razer-dav3-pro.jpg": "/static/media/razer-dav3-pro.4aa61b8606f371fc1394.jpg",
+    "static/media/msi-rtx4070.jpg": "/static/media/msi-rtx4070.749321500c54090c4af3.jpg",
+    "static/media/nzxt-h510.jpg": "/static/media/nzxt-h510.05ad265174ab6c85bfea.jpg",
+    "static/media/samsung-980-pro-1tb.jpg": "/static/media/samsung-980-pro-1tb.d378def2bf66ac920015.jpg",
+    "static/media/dell-u2720q.jpg": "/static/media/dell-u2720q.3a9642d64e231f131af6.jpg",
+    "static/media/kingston-fury-64gb.jpg": "/static/media/kingston-fury-64gb.ec87f03c5a4384a7ab3f.jpg",
+    "static/media/msi-rtx4080super.jpg": "/static/media/msi-rtx4080super.45fd0334b1447c1b7220.jpg",
+    "static/media/intel-core-i9-13900k.jpg": "/static/media/intel-core-i9-13900k.59b2fb9a1c493e284a8a.jpg",
+    "static/media/amd-ryzen-5-7600.jpg": "/static/media/amd-ryzen-5-7600.0bf67e8eb0e235ce4adf.jpg",
+    "static/media/corsair-rm850x.jpg": "/static/media/corsair-rm850x.52f5c27cb2c3a4203372.jpg",
+    "static/media/gigabyte-p650b.jpg": "/static/media/gigabyte-p650b.75b64c10aae53f7d44fe.jpg",
+    "static/media/kingston-nv2-500gb.jpg": "/static/media/kingston-nv2-500gb.d7d10486dd68e764064d.jpg",
+    "static/media/amd-ryzen-9-7900x.jpg": "/static/media/amd-ryzen-9-7900x.4d4df90ba35acde3f131.jpg",
+    "static/media/asus-prime-b650m-a.jpg": "/static/media/asus-prime-b650m-a.f5560ab2efd4f851f96d.jpg",
+    "index.html": "/index.html",
+    "main.47c09d89.css.map": "/static/css/main.47c09d89.css.map",
+    "main.0c386384.js.map": "/static/js/main.0c386384.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.47c09d89.css",
+    "static/js/main.0c386384.js"
+  ]
+}
